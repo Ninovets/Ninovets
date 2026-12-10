@@ -1,8 +1,8 @@
 ### Hey!
 
-I'm a **hobby programmer** who has learned **absolutely nothing** (will learn more in the future)
+I'm a **systems-minded hobby developer** focused on clean architecture and interactive software
 
-Beyond programming, I'm currently studying as a <b>sophomore</b> (3rd year) <b>student</b> at the <i>[National gymnasium for ancient languages and culture "St. Constantinus Cyrillus-Philosophus"](https://ngdek.com/)</i> in Bulgaria <img src="https://images.emojiterra.com/twitter/v14.0/1024px/1f1e7-1f1ec.png" alt="BG-Emoji" width="20" height="20" valign="middle"/>
+Beyond programming, I'm currently studying as a <b>sophomore</b> (10th grade) <b>student</b> at the <i>[National Gymnasium for Ancient Languages and Culture "St. Constantinus Cyrillus-Philosophus"](https://ngdek.com/)</i> in Sofia, Bulgaria <img src="https://images.emojiterra.com/twitter/v14.0/1024px/1f1e7-1f1ec.png" alt="BG-Emoji" width="20" height="20" valign="middle"/>
 
 <div align="center">
   <img src="https://wsrv.nl/?url=raw.githubusercontent.com/Ninovets/Ninovets/main/HorizontalBanner.jpg" alt="Banner">
@@ -170,93 +170,78 @@ Beyond programming, I'm currently studying as a <b>sophomore</b> (3rd year) <b>s
 
 ----------
 
-### Cognitive Profile (Optional, so you know me better :D)
-
-<details>
-<summary>Cognitive profile</summary>
-​
-<p align="left">
-  <span style="font-size: 24px; vertical-align: middle;">
-    <b><ins>INTP - ENTP - INFP</ins></b> <i></i> ••||•• From <a href="https://www.keys2cognition.com/explore.htm" target="_blank" style="color: #58a6ff;">Keys2Cognition</a>
-  </span>
-</p>
-
-#### Process Profiles:
-
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Ti</b> (Introverted Thinking) &nbsp;&nbsp; <img src="https://geps.dev/progress/46.1?label=46.1&min=0&max=50&barColor=58a6ff" valign="middle" /> &nbsp;<b>(Excellent)</b></span></p>
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Fi</b> (Introverted Feeling) &nbsp;&nbsp;&nbsp; <img src="https://geps.dev/progress/39.7?label=39.7&min=0&max=50&barColor=58a6ff" valign="middle" /> &nbsp;<b>(Excellent)</b></span></p>
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Ne</b> (Extraverted Intuiting)  <img src="https://geps.dev/progress/35.0?label=35.0&min=0&max=50&barColor=2ecc71" valign="middle" /> &nbsp;<b>(Good)</b></span></p>
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Te</b> (Extraverted Thinking) &nbsp; <img src="https://geps.dev/progress/33.8?label=33.8&min=0&max=50&barColor=2ecc71" valign="middle" /> &nbsp;<b>(Good)</b></span></p>
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Ni</b> (Introverted Intuiting) &nbsp; <img src="https://geps.dev/progress/23.6?label=23.6&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Si</b> (Introverted Sensing) &nbsp;&nbsp; <img src="https://geps.dev/progress/22.0?label=22.0&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Fe</b> (Extraverted Feeling) &nbsp;&nbsp; <img src="https://geps.dev/progress/19.8?label=19.8&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
-- <p align="left"><span style="font-size: 18px; vertical-align: middle;">&nbsp;&nbsp;<b>Se</b> (Extraverted Sensing) &nbsp;&nbsp; <img src="https://geps.dev/progress/16.8?label=16.8&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
-
-#### Top Function Pair: <ins>NT</ins> (134.5)
-
-<br clear="right" />
-
-</details>
-
-----------
-
-### Core stack:
+### Core Stack
 
 - <p align="left">
-  <img src="https://avatars.githubusercontent.com/u/104525888?s=200&v=4" alt="Luau (Roblox)" width="100" valign="middle"/> 
-  <span style="font-size: 24px; vertical-align: middle;">—</span> 
-  <img src="https://img.shields.io/badge/Intermediate Mastery-75%25-2ecc71?style=for-the-badge&logo=roblox&logoColor=white" valign="middle"/>
+  <img src="https://avatars.githubusercontent.com/u/104525888?s=200&v=4" alt="Luau" width="65" valign="middle"/> 
+  <span style="font-size: 20px; vertical-align: middle;">&nbsp;—&nbsp;</span> 
+  <img src="https://img.shields.io/badge/Luau-Systems%20%26%20UI%20Architecture-2ecc71?style=for-the-badge&logo=roblox&logoColor=white" valign="middle"/>
 </p>
 
 - <p align="left">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/C_Logo.png" alt="C" width="90" valign="middle"/> 
-  <span style="font-size: 24px; vertical-align: middle;">—</span> 
-  <img src="https://img.shields.io/badge/Basics-17%25-e74c3c?style=for-the-badge&logo=c&logoColor=white" valign="middle"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="65" valign="middle"/> 
+  <span style="font-size: 20px; vertical-align: middle;">&nbsp;—&nbsp;</span> 
+  <img src="https://img.shields.io/badge/Python-Automation%20%26%20Desktop%20Utilities-3776AB?style=for-the-badge&logo=python&logoColor=white" valign="middle"/>
 </p>
 
 - <p align="left">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1280px-ISO_C%2B%2B_Logo.svg.png" alt="C++" width="90" valign="middle"/> 
-  <span style="font-size: 24px; vertical-align: middle;">—</span> 
-  <img src="https://img.shields.io/badge/Barely doing anything-3%25-e74c3c?style=for-the-badge&logo=c&logoColor=white" valign="middle"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="65" valign="middle"/> 
+  <span style="font-size: 20px; vertical-align: middle;">&nbsp;—&nbsp;</span> 
+  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-Memory%20%26%20Low--Level%20Fundamentals-00599C?style=for-the-badge&logo=c&logoColor=white" valign="middle"/>
 </p>
 
 ---
 
-### Exploring:
+### Currently Exploring
 
 - <p align="left">
-  <img src="https://cdn.iconscout.com/icon/free/png-256/free-javascript-logo-icon-svg-download-png-2284965.png?f=webp" alt="JavaScript" width="100" valign="middle"/> 
-  <span style="font-size: 22px; vertical-align: middle;">&nbsp;—&nbsp; Because it's used everywhere and I'm forced to learn it at some point</span>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Web tooling, APIs, and asynchronous runtimes</span>
 </p>
 
 - <p align="left">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/Lua-Logo.svg" alt="Lua" width="100" valign="middle"/> 
-  <span style="font-size: 22px; vertical-align: middle;">&nbsp;—&nbsp; Because why limit myself only to Roblox?</span>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" alt="Lua" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Standalone scripting and embedded engines beyond Roblox</span>
 </p>
 
 - <p align="left">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/1280px-Python-logo-notext.svg.png" alt="Python" width="100" valign="middle"/> 
-  <span style="font-size: 22px; vertical-align: middle;">&nbsp;—&nbsp; Same with JavaScript</span>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Mobile application architecture</span>
 </p>
 
-- <p align="left">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Kotlin_Icon.png" alt="Kotlin" width="100" valign="middle"/>
-  <span style="font-size: 22px; vertical-align: middle;">&nbsp;—&nbsp; Because Android and mobile app development (aaa)</span>
+----------
+
+### Cognitive Profile (Optional)
+
+<details>
+<summary>View Keys2Cognition Breakdown</summary>
+
+<p align="left">
+  <span style="font-size: 22px; vertical-align: middle;">
+    <b><ins>INTP - ENTP - INFP</ins></b> ••||•• From <a href="https://www.keys2cognition.com/explore.htm" target="_blank" style="color: #58a6ff;">Keys2Cognition</a>
+  </span>
 </p>
 
-- <p align="left">
-  <img src="https://cdn-icons-png.flaticon.com/512/5968/5968371.png" alt="Swift" width="100" valign="middle"/> 
-  <span style="font-size: 22px; vertical-align: middle;">&nbsp;—&nbsp; If I pursue Kotlin, I better do Swift too because yes</span>
-</p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Ti</b> (Introverted Thinking) &nbsp;&nbsp; <img src="https://geps.dev/progress/46.1?label=46.1&min=0&max=50&barColor=58a6ff" valign="middle" /> &nbsp;<b>(Excellent)</b></span></p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Fi</b> (Introverted Feeling) &nbsp;&nbsp;&nbsp; <img src="https://geps.dev/progress/39.7?label=39.7&min=0&max=50&barColor=58a6ff" valign="middle" /> &nbsp;<b>(Excellent)</b></span></p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Ne</b> (Extraverted Intuiting)  <img src="https://geps.dev/progress/35.0?label=35.0&min=0&max=50&barColor=2ecc71" valign="middle" /> &nbsp;<b>(Good)</b></span></p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Te</b> (Extraverted Thinking) &nbsp; <img src="https://geps.dev/progress/33.8?label=33.8&min=0&max=50&barColor=2ecc71" valign="middle" /> &nbsp;<b>(Good)</b></span></p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Ni</b> (Introverted Intuiting) &nbsp; <img src="https://geps.dev/progress/23.6?label=23.6&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Si</b> (Introverted Sensing) &nbsp;&nbsp; <img src="https://geps.dev/progress/22.0?label=22.0&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Fe</b> (Extraverted Feeling) &nbsp;&nbsp; <img src="https://geps.dev/progress/19.8?label=19.8&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
+- <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Se</b> (Extraverted Sensing) &nbsp;&nbsp; <img src="https://geps.dev/progress/16.8?label=16.8&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
 
+#### Top Function Pair: <ins>NT</ins> (134.5)
+
+</details>
 
 -------
 
-### Want to contact me?
+### Contact
   
 <a href="mailto:ninovets.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" width="175" height="50" />
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" width="160" height="45" />
 </a>
 <a href="https://discord.com/users/1030172775140311061">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" width="175" height="50" />
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" width="160" height="45" />
 </a>
