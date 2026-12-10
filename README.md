@@ -5,7 +5,7 @@ I'm a **systems-minded hobby developer** focused on clean architecture and inter
 Beyond programming, I'm currently studying as a <b>sophomore</b> (10th grade) <b>student</b> at the <i>[National Gymnasium for Ancient Languages and Culture "St. Constantinus Cyrillus-Philosophus"](https://ngdek.com/)</i> in Sofia, Bulgaria <img src="https://images.emojiterra.com/twitter/v14.0/1024px/1f1e7-1f1ec.png" alt="BG-Emoji" width="20" height="20" valign="middle"/>
 
 <div align="center">
-  <img src="https://wsrv.nl/?url=raw.githubusercontent.com/Ninovets/Ninovets/main/HorizontalBanner.jpg" alt="Banner">
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/HorizontalBanner.jpg" alt="Banner">
 </div>
 
 <hr>
@@ -173,21 +173,15 @@ Beyond programming, I'm currently studying as a <b>sophomore</b> (10th grade) <b
 ### Core Stack
 
 - <p align="left">
-  <img src="https://avatars.githubusercontent.com/u/104525888?s=200&v=4" alt="Luau" width="65" valign="middle"/> 
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/icons/Luau.svg" alt="Luau" width="65" valign="middle"/> 
   <span style="font-size: 20px; vertical-align: middle;">&nbsp;—&nbsp;</span> 
-  <img src="https://img.shields.io/badge/Luau-Systems%20%26%20UI%20Architecture-2ecc71?style=for-the-badge&logo=roblox&logoColor=white" valign="middle"/>
+  <img src="https://img.shields.io/badge/Lua%20%2F%20Luau-Systems%20%26%20UI%20Architecture-2ecc71?style=for-the-badge&logo=lua&logoColor=white" valign="middle"/>
 </p>
 
 - <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="65" valign="middle"/> 
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/icons/CLang.svg" alt="C" width="65" valign="middle"/> 
   <span style="font-size: 20px; vertical-align: middle;">&nbsp;—&nbsp;</span> 
-  <img src="https://img.shields.io/badge/Python-Automation%20%26%20Desktop%20Utilities-3776AB?style=for-the-badge&logo=python&logoColor=white" valign="middle"/>
-</p>
-
-- <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" width="65" valign="middle"/> 
-  <span style="font-size: 20px; vertical-align: middle;">&nbsp;—&nbsp;</span> 
-  <img src="https://img.shields.io/badge/C%20%2F%20C%2B%2B-Memory%20%26%20Low--Level%20Fundamentals-00599C?style=for-the-badge&logo=c&logoColor=white" valign="middle"/>
+  <img src="https://img.shields.io/badge/C-Memory%20%26%20Low--Level%20Fundamentals-00599C?style=for-the-badge&logo=c&logoColor=white" valign="middle"/>
 </p>
 
 ---
@@ -195,18 +189,28 @@ Beyond programming, I'm currently studying as a <b>sophomore</b> (10th grade) <b
 ### Currently Exploring
 
 - <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="55" valign="middle"/> 
-  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Web tooling, APIs, and asynchronous runtimes</span>
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/icons/CPP.svg" alt="C++" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Early experimentation &amp; low-level systems curiosity</span>
 </p>
 
 - <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" alt="Lua" width="55" valign="middle"/> 
-  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Standalone scripting and embedded engines beyond Roblox</span>
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/icons/Python.svg" alt="Python" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Scripting, automation, and desktop tools</span>
 </p>
 
 - <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="55" valign="middle"/> 
-  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Mobile application architecture</span>
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/icons/JavaScript.png" alt="JavaScript" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Web tooling and general-purpose scripting</span>
+</p>
+
+- <p align="left">
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/icons/Kotlin.png" alt="Kotlin" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; Android and mobile app development</span>
+</p>
+
+- <p align="left">
+  <img src="https://raw.githubusercontent.com/Ninovets/Ninovets/main/assets/icons/Swift.png" alt="Swift" width="55" valign="middle"/> 
+  <span style="font-size: 18px; vertical-align: middle;">&nbsp;—&nbsp; iOS and Apple-ecosystem development</span>
 </p>
 
 ----------
@@ -214,7 +218,7 @@ Beyond programming, I'm currently studying as a <b>sophomore</b> (10th grade) <b
 ### Cognitive Profile (Optional)
 
 <details>
-<summary>View Keys2Cognition Breakdown</summary>
+<summary>View</summary>
 
 <p align="left">
   <span style="font-size: 22px; vertical-align: middle;">
@@ -231,7 +235,7 @@ Beyond programming, I'm currently studying as a <b>sophomore</b> (10th grade) <b
 - <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Fe</b> (Extraverted Feeling) &nbsp;&nbsp; <img src="https://geps.dev/progress/19.8?label=19.8&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
 - <p align="left"><span style="font-size: 16px; vertical-align: middle;">&nbsp;&nbsp;<b>Se</b> (Extraverted Sensing) &nbsp;&nbsp; <img src="https://geps.dev/progress/16.8?label=16.8&min=0&max=50&barColor=e74c3c" valign="middle" /> &nbsp;<b>(Limited)</b></span></p>
 
-#### Top Function Pair: <ins>NT</ins> (134.5)
+<h4>Top Function Pair: <ins>NT</ins> (134.5)</h4>
 
 </details>
 
