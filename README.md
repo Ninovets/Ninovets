@@ -246,6 +246,6 @@ Beyond programming, I'm currently studying as a <b>sophomore</b> (10th grade) <b
 <a href="mailto:ninovets.dev@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" width="160" height="45" />
 </a>
-<a href="https://discord.com/users/1030172775140311061">
+<a href="https://discord.com/users/1580988922564190248">
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" width="160" height="45" />
 </a>
